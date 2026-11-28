@@ -1,0 +1,157 @@
+
+/* Pengaturan dasar halaman */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5eee6;
+    color: #604b3b;
+    margin: 0;
+    padding: 25px;
+}
+
+/* Container utama */
+.container {
+    max-width: 900px;
+    margin: auto;
+    background-color: #fffaf5;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Judul halaman */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    color: #60402f;
+    text-align: center;
+}
+
+header h2 {
+    color: #92745e;
+}
+
+/* Judul bagian */
+h2 {
+    color: #76543d;
+    margin-top: 25px;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th {
+    background-color: #b58b68;
+    color: white;
+    padding: 13px;
+    border: 1px solid #d8c3ad;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #d8c3ad;
+    text-align: center;
+}
+
+/* Menyorot satu baris model terbaik */
+#model-terbaik {
+    background-color: #d9ead3;
+    font-weight: bold;
+}
+
+/* Kesimpulan */
+.kesimpulan {
+    margin-top: 25px;
+}
+
+.kesimpulan li {
+    margin-bottom: 10px;
+}
+
+/* Kata terbaik */
+.terbaik {
+    background-color: #fff2a8;
+    font-style: italic;
+    padding: 3px 5px;
+}
+
+/* Dokumentasi */
+.dokumentasi {
+    margin-top: 25px;
+}
+
+a {
+    color: #95613f;
+}
+
+/* Form */
+.form-container {
+    background-color: #eee8e1;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 10px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input[type="text"],
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbb9a7;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.pilihan {
+    margin-bottom: 8px;
+}
+
+.pilihan label {
+    display: inline;
+    font-weight: normal;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-reset {
+    background-color: #c9b8a7;
+    color: #49382c;
+}
+
+.btn-submit {
+    background-color: #8b6347;
+    color: white;
+}
+
+/* Hasil JavaScript */
+.hasil-javascript {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #eee8e1;
+    border-radius: 8px;
+}
